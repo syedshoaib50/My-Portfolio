@@ -6,7 +6,7 @@
 
 *Specializing in advanced research and innovative methodology — turning complex data into visual stories.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-www.smsm--portfolio.com-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.smsm-portfolio.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-www.smsm--portfolio.io-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.smsm-portfolio.com)
 [![Email](https://img.shields.io/badge/Email-shoaibmehdi21%40gmail.com-ec4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shoaibmehdi21@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-a855f7?style=for-the-badge&logo=googlemaps&logoColor=white)]()
 
