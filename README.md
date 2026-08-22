@@ -6,7 +6,6 @@
 
 *Specializing in advanced research and innovative methodology — turning complex data into visual stories.*
 
-[![Portfolio]
 [![Email](https://img.shields.io/badge/Email-shoaibmehdi21%40gmail.com-ec4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shoaibmehdi21@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-a855f7?style=for-the-badge&logo=googlemaps&logoColor=white)]()
 
