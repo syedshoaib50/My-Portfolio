@@ -91,6 +91,6 @@ Merging functional academic content with cutting-edge, modern visual presentatio
 
 **Lahore, Punjab, Pakistan** &nbsp;|&nbsp; **shoaibmehdi21@gmail.com** &nbsp;|&nbsp; **+92 308 1505404**
 
-⭐️ *Thanks for stopping by — feel free to explore my pinned repositories below!*
+⭐️ *Thanks for watching my portfolio *
 
 </div>
